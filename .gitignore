@@ -1,0 +1,17 @@
+# Virtual environment & Python cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Generated audit reports, fetched HTML & personal config
+output/
+audit_*.txt
+fetched_*.html
+config.json
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+*~
+*.swp

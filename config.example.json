@@ -1,0 +1,8 @@
+{
+  "tor_host": "127.0.0.1",
+  "tor_ports": [9050, 9150],
+  "tor_control_port": 9051,
+  "output_dir": "output",
+  "falkon_bin": "",
+  "falkon_lib": ""
+}
