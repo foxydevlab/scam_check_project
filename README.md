@@ -3,6 +3,7 @@
 **A Tor-routed URL security & phishing heuristic auditor paired with a disposable browser control hub for Linux.**
 
 `scam_check_project` lets you inspect suspicious links, check HTTP redirect chains and HTML forms safely over Tor SOCKS5h (`127.0.0.1:9050` / `9150`) without exposing your real IP address or DNS queries, and launch isolated, auto-wiped browser sessions over Tor.
+<img width="1176" height="694" alt="scam_check_20261225_232330" src="https://github.com/user-attachments/assets/3af9e52a-1496-4b8e-93c9-d4f3a74a9e3e" />
 
 ---
 
